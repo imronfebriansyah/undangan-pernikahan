@@ -356,6 +356,12 @@ function openInvitation() {
   document.getElementById("invitation").style.display = "block";
   window.scrollTo(0, 0);
 }
+  const story = document.querySelector('.love-story');
+const photo = document.querySelector('img[src="prewedding.jpg"]');
+
+if (story && photo) {
+  photo.parentElement.after(story);
+}
 </script>
 
 </body>
